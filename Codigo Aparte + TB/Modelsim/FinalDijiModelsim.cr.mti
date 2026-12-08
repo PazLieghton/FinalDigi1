@@ -26,17 +26,14 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling entity ROM
 -- Compiling architecture ROM_arq of ROM
 
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd}
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling entity contador_binario10
 -- Compiling architecture estructural of contador_binario10
-** Error: (vcom-11) Could not find work.ffd.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd(46): (vcom-1195) Cannot find expanded name "work.ffd".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd(46): Unknown expanded name.
-** Note: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd(57): VHDL Compiler exiting
+-- Loading entity ffd
 
-} {6.0 7.0 8.0 9.0} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd}
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling entity Voltimetro_toplevel
@@ -62,38 +59,37 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling entity bcd_counter
 -- Compiling architecture structural of bcd_counter
 
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd}
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling entity bin_counter
 -- Compiling architecture structural of bin_counter
-** Error: (vcom-11) Could not find work.contador_binario10.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd(14): (vcom-1195) Cannot find expanded name "work.contador_binario10".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd(14): Unknown expanded name.
+-- Loading entity contador_binario10
 -- Loading entity bcd_counter
-** Error: (vcom-11) Could not find work.contador_binario10.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd(23): (vcom-1195) Cannot find expanded name "work.contador_binario10".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd(23): Unknown expanded name.
-** Note: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd(29): VHDL Compiler exiting
 
-} {6.0 7.0 8.0 9.0 10.0 11.0 12.0 13.0} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd}
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling entity sigma_delta
 -- Compiling architecture structural of sigma_delta
 
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_Voltimetro_toplevel.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd}
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_vga.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_vga.vhd}
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Compiling entity tb_vga_sync
+-- Compiling architecture sim of tb_vga_sync
+-- Loading package TEXTIO
+-- Loading package NUMERIC_BIT
+-- Loading entity Vga_lab
+
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_Voltimetro_toplevel.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling entity tb_Voltimetro_toplevel
 -- Compiling architecture sim of tb_Voltimetro_toplevel
 -- Loading entity Voltimetro_toplevel
-** Error: C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd(37): Illegal sequential statement.
-** Error: C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd(38): Illegal sequential statement.
-** Error: C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd(39): Illegal sequential statement.
-** Note: C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd(48): VHDL Compiler exiting
 
-} {7.0 10.0} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd}
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling entity Voltimetro
@@ -110,28 +106,16 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling entity bcd_counter_3d
 -- Compiling architecture structural of bcd_counter_3d
 
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd}
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling entity canal_medicion
 -- Compiling architecture estructural of canal_medicion
-** Error: (vcom-11) Could not find work.sigma_delta.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(23): (vcom-1195) Cannot find expanded name "work.sigma_delta".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(23): Unknown expanded name.
-** Error: (vcom-11) Could not find work.ffd.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(32): (vcom-1195) Cannot find expanded name "work.ffd".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(32): Unknown expanded name.
-** Error: (vcom-11) Could not find work.contador_binario10.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(43): (vcom-1195) Cannot find expanded name "work.contador_binario10".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(43): Unknown expanded name.
+-- Loading entity sigma_delta
+-- Loading entity ffd
+-- Loading entity contador_binario10
 -- Loading entity bcd_counter
 -- Loading entity bcd_counter_3d
-** Error: (vcom-11) Could not find work.ffd.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(76): (vcom-1195) Cannot find expanded name "work.ffd".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(76): Unknown expanded name.
-** Error: (vcom-11) Could not find work.reg_12bit.
-** Error (suppressible): C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(85): (vcom-1195) Cannot find expanded name "work.reg_12bit".
-** Error: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(85): Unknown expanded name.
-** Note: C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd(93): VHDL Compiler exiting
+-- Loading entity reg_12bit
 
-} {6.0 7.0 8.0 10.0 11.0 13.0 14.0 15.0 17.0 18.0 19.0 21.0 22.0 23.0} {}}
+} {} {}}
