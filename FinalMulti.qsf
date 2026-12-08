@@ -74,7 +74,7 @@ set_global_assignment -name DEVICE_MIGRATION_LIST EP2C5T144C8
 
 set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
 
-# Las tres salidas de realimentación excitan resistencias de 10 kΩ (P87, P74 y P75).
+
 set_instance_assignment -name CURRENT_STRENGTH_NEW "4MA" -to p2_io1[11]
 set_instance_assignment -name CURRENT_STRENGTH_NEW "4MA" -to p2_io1[4]
 set_instance_assignment -name CURRENT_STRENGTH_NEW "4MA" -to p2_io1[5]
