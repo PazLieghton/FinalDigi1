@@ -1,6 +1,7 @@
 Voltímetro digital de tres canales con entradas RC, lectura BCD y salida VGA de 800 × 600.
 Hice un custom wiring (Identico al del laboratorio para probar 3 canales)
 
+Video Presentacion:
 
 https://github.com/user-attachments/assets/a6a64ea1-5c2a-430b-8204-06943bf06049
 
