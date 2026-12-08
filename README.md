@@ -1,6 +1,8 @@
 Voltímetro digital de tres canales con entradas RC, lectura BCD y salida VGA de 800 × 600.
 Hice un custom wiring (Identico al del laboratorio para probar 3 canales)
-<img width="730" height="980" alt="image" src="https://github.com/user-attachments/assets/b9378381-0a2e-4550-910d-1330512fd24f" />
+
+<img width="375" height="490" alt="image" src="https://github.com/user-attachments/assets/b9378381-0a2e-4550-910d-1330512fd24f" />
+
 (3 Potenciometros, 10k, resistencias todas a 10k) -> Joystick KY - 023 son dos potes
 
 FINAL Electronica Digital 1 - Los codigos mandatorios que no se cambiaron son:
@@ -14,6 +16,12 @@ Altera Cyclone II EP2C5T144C8.
 50 MHz -> dividido a 25 MHz en toplevel mandatorio
 
 3.379.200 muestras (≈135 ms).
+
+
+VIDEO:
+
+
+https://github.com/user-attachments/assets/a6a64ea1-5c2a-430b-8204-06943bf06049
 
 
 
