@@ -9,7 +9,8 @@ FINAL Electronica Digital 1 - Los codigos mandatorios que no se cambiaron son:
 1 - Voltimetro\_toplevel
 2 - ROM\_EP2C5
 3 - acyiib -> El codigo de asignacion de pines es en acyiib\_impl
-<img width="417" height="445" alt="image" src="https://github.com/user-attachments/assets/115d7bd9-576a-43eb-a0bb-8793262a0233" />
+
+https://github.com/user-attachments/assets/a6a64ea1-5c2a-430b-8204-06943bf06049
 
 Altera Cyclone II EP2C5T144C8.
 
@@ -17,11 +18,6 @@ Altera Cyclone II EP2C5T144C8.
 
 3.379.200 muestras (≈135 ms).
 
-
-VIDEO:
-
-
-https://github.com/user-attachments/assets/a6a64ea1-5c2a-430b-8204-06943bf06049
 
 
 
