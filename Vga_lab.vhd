@@ -1,5 +1,5 @@
---VGA 800x600 (Codigo con + Dificultades) (Mucha ayuda de IA en Vga_lab)(Deepseek)
---De hecho eso hizo que yo este tanto tiempo intentando arreglar el sincronismo
+--VGA 800x600 (Codigo con + Dificultades) 
+--Mucha dificultades eso hizo que yo este tanto tiempo intentando arreglar el sincronismo
 --Para solucionar tuve que modelar en modelsim.
 library ieee;
 use ieee.numeric_bit.all;
