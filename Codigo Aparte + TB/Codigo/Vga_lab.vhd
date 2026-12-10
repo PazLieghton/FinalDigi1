@@ -79,11 +79,15 @@ begin
     -- HS: 105–120; VS: 601–604.
     hs <= (not grupo_x(9)) and (not grupo_x(8)) and (not grupo_x(7))
           and grupo_x(6) and grupo_x(5)
-          and ((not grupo_x(4) and grupo_x(3) and
-                (grupo_x(2) or grupo_x(1) or grupo_x(0)))
-            or (grupo_x(4) and
-                (not grupo_x(3) or
-                 (not grupo_x(2) and not grupo_x(1) and not grupo_x(0))));
+          and (
+              (not grupo_x(4) and grupo_x(3) and
+               (grupo_x(2) or grupo_x(1) or grupo_x(0)))
+              or
+              (grupo_x(4) and
+               ((not grupo_x(3)) or
+                ((not grupo_x(2)) and (not grupo_x(1)) and (not grupo_x(0))))
+              )
+          );
     vs <= '1' when unsigned(v) >= 601 and unsigned(v) < 605 else '0';
 
     captura_cuadro <= fin_linea and fin_cuadro;
