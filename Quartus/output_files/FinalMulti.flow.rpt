@@ -1,5 +1,5 @@
 Flow report for FinalMulti
-Tue Dec 08 11:30:47 2026
+Wed Dec 09 23:11:15 2026
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -40,7 +40,7 @@ applicable agreement for further details.
 +--------------------------------------------------------------------------------------+
 ; Flow Summary                                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Flow Status                        ; Successful - Tue Dec 08 11:30:45 2026           ;
+; Flow Status                        ; Successful - Wed Dec 09 23:11:13 2026           ;
 ; Quartus II 64-Bit Version          ; 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition ;
 ; Revision Name                      ; FinalMulti                                      ;
 ; Top-level Entity Name              ; acyiib                                          ;
@@ -64,7 +64,7 @@ applicable agreement for further details.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 12/08/2026 11:30:35 ;
+; Start date & time ; 12/09/2026 23:10:59 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; FinalMulti          ;
 +-------------------+---------------------+
@@ -75,7 +75,7 @@ applicable agreement for further details.
 +-------------------------------------+-------------------------------+---------------+---------------------+------------+
 ; Assignment Name                     ; Value                         ; Default Value ; Entity Name         ; Section Id ;
 +-------------------------------------+-------------------------------+---------------+---------------------+------------+
-; COMPILER_SIGNATURE_ID               ; 9619531576453.179674023511452 ; --            ; --                  ; --         ;
+; COMPILER_SIGNATURE_ID               ; 9619531576453.179686865932320 ; --            ; --                  ; --         ;
 ; MAX_CORE_JUNCTION_TEMP              ; 85                            ; --            ; --                  ; --         ;
 ; MIN_CORE_JUNCTION_TEMP              ; 0                             ; --            ; --                  ; --         ;
 ; PARTITION_COLOR                     ; 16764057                      ; --            ; Voltimetro_toplevel ; Top        ;
@@ -95,10 +95,10 @@ applicable agreement for further details.
 ; Module Name               ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +---------------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Analysis & Synthesis      ; 00:00:05     ; 1.0                     ; 4637 MB             ; 00:00:04                           ;
-; Fitter                    ; 00:00:03     ; 1.0                     ; 4808 MB             ; 00:00:03                           ;
-; Assembler                 ; 00:00:01     ; 1.0                     ; 4553 MB             ; 00:00:01                           ;
+; Fitter                    ; 00:00:05     ; 1.0                     ; 4806 MB             ; 00:00:03                           ;
+; Assembler                 ; 00:00:01     ; 1.0                     ; 4554 MB             ; 00:00:01                           ;
 ; TimeQuest Timing Analyzer ; 00:00:01     ; 1.0                     ; 4557 MB             ; 00:00:01                           ;
-; Total                     ; 00:00:10     ; --                      ; --                  ; 00:00:09                           ;
+; Total                     ; 00:00:12     ; --                      ; --                  ; 00:00:09                           ;
 +---------------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 
