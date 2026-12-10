@@ -33,7 +33,7 @@ Z3 o-work work -2002 -explicit
 Z4 tExplicit 1 CvgOpt 0
 Ebcd_counter
 Z5 w1796740234
-!i122 29
+!i122 59
 R1
 Z6 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter.vhd
 Z7 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter.vhd
@@ -43,9 +43,9 @@ VJzZz>WU>a>2RjM3FhF;jG3
 !s100 ^Tj>ClOa@cbUQj]@H[hI@1
 R2
 32
-Z8 !s110 1796772376
+Z8 !s110 1796916936
 !i10b 1
-Z9 !s108 1796772376.000000
+Z9 !s108 1796916936.000000
 Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter.vhd|
 Z11 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter.vhd|
 !i113 1
@@ -53,7 +53,7 @@ R3
 R4
 Astructural
 Z12 DEx4 work 11 bcd_counter 0 22 JzZz>WU>a>2RjM3FhF;jG3
-!i122 29
+!i122 59
 l31
 L12 45
 VZ3Zo=J5:oRzjPG=bmW>X40
@@ -70,7 +70,7 @@ R3
 R4
 Ebcd_counter_3d
 Z13 w1796740036
-!i122 30
+!i122 60
 R1
 Z14 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter_3d.vhd
 Z15 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter_3d.vhd
@@ -90,7 +90,7 @@ R3
 R4
 Astructural
 Z18 DEx4 work 14 bcd_counter_3d 0 22 noQ]FJGmoCF_@bDD7J_O91
-!i122 30
+!i122 60
 l26
 L11 28
 V2X5WMW1dJ=a[3lOVnZYW]0
@@ -107,7 +107,7 @@ R3
 R4
 Ebin_counter
 Z19 w1796739926
-!i122 31
+!i122 61
 R1
 Z20 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd
 Z21 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bin_counter.vhd
@@ -129,7 +129,7 @@ Astructural
 R12
 Z24 DEx4 work 18 contador_binario10 0 22 knUcNgNY@MCN:FFSEY2LM2
 Z25 DEx4 work 11 bin_counter 0 22 dlOe[lAP3ofZB?[o>;_R>3
-!i122 31
+!i122 61
 l12
 L10 20
 VKJPzzmeQWFh87lCB3;YOo1
@@ -145,8 +145,8 @@ R23
 R3
 R4
 Ecanal_medicion
-Z26 w1796739510
-!i122 32
+Z26 w1796870651
+!i122 62
 R1
 Z27 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd
 Z28 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd
@@ -172,14 +172,14 @@ R24
 Z32 DEx4 work 3 ffd 0 22 WDPQUY]<TU0am2TL<X0C@2
 Z33 DEx4 work 11 sigma_delta 0 22 [9[4:=4WPNEJA4Ni2DR3M2
 Z34 DEx4 work 14 canal_medicion 0 22 ?UF4KfaRaG1o^;Imz@9ih1
-!i122 32
+!i122 62
 l21
 L12 82
-V0<Id6BYo3nfaJ8bV>@ZHc2
-!s100 =o6P=lZ6La900hE0JkH2j0
+VLa;J_m@K^Df4PdPJcNF6o3
+!s100 jeZcD;H;5zCf6I[fdM05E2
 R2
 32
-R8
+Z35 !s110 1796916937
 !i10b 1
 R9
 R29
@@ -188,20 +188,20 @@ R30
 R3
 R4
 Econtador_binario10
-Z35 w1796739769
-!i122 33
+Z36 w1796739769
+!i122 63
 R1
-Z36 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd
-Z37 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd
+Z37 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd
+Z38 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd
 l0
 L3 1
 VknUcNgNY@MCN:FFSEY2LM2
 !s100 M?VY77jWlUBNgNL]gUjnP2
 R2
 32
-Z38 !s110 1796772377
+R35
 !i10b 1
-Z39 !s108 1796772377.000000
+Z39 !s108 1796916937.000000
 Z40 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd|
 Z41 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/contador_binario10.vhd|
 !i113 1
@@ -210,14 +210,14 @@ R4
 Aestructural
 R32
 R24
-!i122 33
+!i122 63
 l19
 L14 44
 V]hO3P:aS;z3PbZS_4=8Ha3
 !s100 HIBG>24DNQboYm@VjeM[82
 R2
 32
-R38
+R35
 !i10b 1
 R39
 R40
@@ -227,7 +227,7 @@ R3
 R4
 Effd
 Z42 w1796729961
-!i122 34
+!i122 64
 R1
 Z43 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ffd.vhd
 Z44 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ffd.vhd
@@ -237,7 +237,7 @@ VWDPQUY]<TU0am2TL<X0C@2
 !s100 Hk9EZCoJKBP=D9aR;K<7Z0
 R2
 32
-R38
+R35
 !i10b 1
 R39
 Z45 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ffd.vhd|
@@ -247,14 +247,14 @@ R3
 R4
 Affd_arq
 R32
-!i122 34
+!i122 64
 l15
 L14 13
 V6P]kD3?iKo9E9IdZ=G7MM0
 !s100 z1H9`58gMl=heKQ<N?<On2
 R2
 32
-R38
+R35
 !i10b 1
 R39
 R45
@@ -264,7 +264,7 @@ R3
 R4
 Effd_en
 R42
-!i122 34
+!i122 64
 R1
 R43
 R44
@@ -274,7 +274,7 @@ VMlAl`dFG6RLg<ndl4;J_]0
 !s100 >LYoMNE7Se:TT7LgHRhiV2
 R2
 32
-R38
+R35
 !i10b 1
 R39
 R45
@@ -285,14 +285,14 @@ R4
 Aadaptador
 R32
 DEx4 work 6 ffd_en 0 22 MlAl`dFG6RLg<ndl4;J_]0
-!i122 34
+!i122 64
 l44
 L42 15
 VkOBP08_=:8nbn_YUzJkE33
 !s100 b^f8BMF<J2018ZmEP`4ne0
 R2
 32
-R38
+R35
 !i10b 1
 R39
 R45
@@ -301,357 +301,357 @@ R46
 R3
 R4
 Emux_logic
-Z47 w1796738343
+R26
 R0
-Z48 DPx4 ieee 11 numeric_bit 0 22 G2;d`f^X6V]cQEn8_38:i1
-!i122 35
+Z47 DPx4 ieee 11 numeric_bit 0 22 G2;d`f^X6V]cQEn8_38:i1
+!i122 65
 R1
-Z49 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd
-Z50 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd
+Z48 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd
+Z49 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd
 l0
 L6 1
 VEYz4;^VZizUeE82ED9U@z2
 !s100 kcMCIUGiWc7Ofn55RlnL12
 R2
 32
-R38
+R35
 !i10b 1
 R39
-Z51 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd|
-Z52 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd|
+Z50 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd|
+Z51 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd|
 !i113 1
 R3
 R4
 Astructural
 R0
-R48
-Z53 DEx4 work 9 mux_logic 0 22 EYz4;^VZizUeE82ED9U@z2
-!i122 35
-l110
-L15 120
-V?GLzLPeNe7X@o0KFlTfD]1
-!s100 j6mlKXT8V28gVmJoIlJE]1
+R47
+Z52 DEx4 work 9 mux_logic 0 22 EYz4;^VZizUeE82ED9U@z2
+!i122 65
+l113
+L15 123
+Vi:Fz]QVhm3DI63M84X]N73
+!s100 MTJ8ABFkWN^SNBNigNWZ:1
 R2
 32
-R38
+R35
 !i10b 1
 R39
+R50
 R51
-R52
 !i113 1
 R3
 R4
 Ereg_12bit
-Z54 w1796733929
-!i122 36
+Z53 w1796733929
+!i122 66
 R1
-Z55 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd
-Z56 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd
+Z54 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd
+Z55 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd
 l0
 L2 1
 VaS9^^h5;=g3HB39d89V2P0
 !s100 nX6NKPnUh_81O7AHJ_@d?3
 R2
 32
-R38
+R35
 !i10b 1
 R39
-Z57 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd|
-Z58 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd|
+Z56 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd|
+Z57 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd|
 !i113 1
 R3
 R4
 Astructural
 R31
-!i122 36
+!i122 66
 l22
 L12 23
 VB3B3Yh0?6aC7hZAglV77G0
 !s100 GJdUZM;M7efc:VPbF9N[E2
 R2
 32
-R38
+R35
 !i10b 1
 R39
+R56
 R57
-R58
 !i113 1
 R3
 R4
 Erom
-Z59 w1796729379
-!i122 37
+Z58 w1796729379
+!i122 67
 R1
-Z60 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd
-Z61 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd
+Z59 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd
+Z60 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd
 l0
 L3 1
 V=gj7IdlQH@bM;dmU0V>;S1
 !s100 7a8[eSMiN76RY3BoPJkZ`0
 R2
 32
-R38
+R35
 !i10b 1
 R39
-Z62 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd|
-Z63 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd|
+Z61 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd|
+Z62 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/ROM_EP2C5.vhd|
 !i113 1
 R3
 R4
 Arom_arq
-Z64 DEx4 work 3 rom 0 22 =gj7IdlQH@bM;dmU0V>;S1
-!i122 37
+Z63 DEx4 work 3 rom 0 22 =gj7IdlQH@bM;dmU0V>;S1
+!i122 67
 l49
 L12 49
 V]z:Sa7MeI1:RF[aOG^IKe0
 !s100 _1[TIiPP:BMWD>O>]6OM>1
 R2
 32
-R38
+R35
 !i10b 1
 R39
+R61
 R62
-R63
 !i113 1
 R3
 R4
 Esigma_delta
-Z65 w1796733098
-!i122 38
+Z64 w1796733098
+!i122 68
 R1
-Z66 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd
-Z67 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd
+Z65 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd
+Z66 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd
 l0
 L2 1
 V[9[4:=4WPNEJA4Ni2DR3M2
 !s100 U0S@KI[F_9H>:Ba5_mHFQ2
 R2
 32
-R38
+R35
 !i10b 1
 R39
-Z68 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd|
-Z69 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd|
+Z67 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd|
+Z68 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/sigma_delta.vhd|
 !i113 1
 R3
 R4
 Astructural
 R33
-!i122 38
+!i122 68
 l20
 L11 21
 VfQCBTVW2@2`HVk^10AF[61
 !s100 Laam>[hn1O3oLYULFJg783
 R2
 32
-R38
+R35
 !i10b 1
 R39
+R67
 R68
-R69
 !i113 1
 R3
 R4
 Etb_vga_sync
-Z70 w1796772373
-!i122 43
+Z69 w1796914833
+!i122 73
 R1
-Z71 8C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_vga.vhd
-Z72 FC:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_vga.vhd
+Z70 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_vga.vhd
+Z71 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_vga.vhd
 l0
 L2 1
 V;SJFZ5?bRigY9UIQ=F?^^3
 !s100 a58a7bHJC2gZc@m083cC80
 R2
 32
-Z73 !s110 1796772378
+Z72 !s110 1796916938
 !i10b 1
-Z74 !s108 1796772378.000000
-Z75 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_vga.vhd|
-!s107 C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_vga.vhd|
+Z73 !s108 1796916938.000000
+Z74 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_vga.vhd|
+Z75 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_vga.vhd|
 !i113 1
 R3
 R4
 Asim
 R0
-R48
+R47
 Z76 DEx4 work 7 vga_lab 0 22 STCDYQ:S?e=2d6iUbTz5b1
-DEx4 work 11 tb_vga_sync 0 22 ;SJFZ5?bRigY9UIQ=F?^^3
-!i122 43
+Z77 DEx4 work 11 tb_vga_sync 0 22 ;SJFZ5?bRigY9UIQ=F?^^3
+!i122 73
 l9
-L5 63
-V]1Cn95@BLON6P_OZ_87NH3
-!s100 cO=hg0geSW0LVJFoH5fK@3
+Z78 L5 63
+Vg4YkBU8MTQZn^nBXbE9H;2
+!s100 0R?>?:GM0Y`jfzWUeR=db3
 R2
 32
-R73
+R72
 !i10b 1
+R73
 R74
 R75
-Z77 !s107 C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_vga.vhd|
 !i113 1
 R3
 R4
 Etb_voltimetro_toplevel
-Z78 w1796772032
-!i122 42
+Z79 w1796914546
+!i122 72
 R1
-Z79 8C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd
-Z80 FC:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd
+Z80 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_Voltimetro_toplevel.vhd
+Z81 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_Voltimetro_toplevel.vhd
 l0
 L2 1
 VSEQT65eFLezYjPYjITL@R2
 !s100 ?W3Bl]Qgc@<fNiV@gbiSg1
 R2
 32
-R73
+R72
 !i10b 1
-R74
-Z81 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd|
-Z82 !s107 C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd|
+R73
+Z82 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_Voltimetro_toplevel.vhd|
+Z83 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_Voltimetro_toplevel.vhd|
 !i113 1
 R3
 R4
 Asim
-Z83 DEx4 work 19 voltimetro_toplevel 0 22 G`@?I;@>Q0j8BE`Gk]1;Y3
+Z84 DEx4 work 19 voltimetro_toplevel 0 22 G`@?I;@>Q0j8BE`Gk]1;Y3
 DEx4 work 22 tb_voltimetro_toplevel 0 22 SEQT65eFLezYjPYjITL@R2
-!i122 42
+!i122 72
 l13
 L5 62
 V_>[Y`aHB[:X9H8od8W`1L1
 !s100 _XUWMWjTB[6i;2MoHVbOi1
 R2
 32
-R73
+R72
 !i10b 1
-R74
-R81
+R73
 R82
+R83
 !i113 1
 R3
 R4
 Evga_lab
-Z84 w1796759679
+Z85 w1796871538
 R0
-R48
-!i122 39
+R47
+!i122 69
 R1
-Z85 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd
-Z86 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd
+Z86 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd
+Z87 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd
 l0
 L7 1
 VSTCDYQ:S?e=2d6iUbTz5b1
 !s100 zAE1j@[;C98dhYk?ZZ;6X0
 R2
 32
-R38
+R35
 !i10b 1
 R39
-Z87 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd|
-Z88 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd|
+Z88 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd|
+Z89 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Vga_lab.vhd|
 !i113 1
 R3
 R4
 Aestructural
 R32
-R64
-R53
+R63
+R52
 R31
 R24
 R0
-R48
+R47
 R76
-!i122 39
+!i122 69
 l37
-L16 132
-V>gf_AMlS<2@YJXbDh65a[1
-!s100 A^=2M?nGDJTd1=e<eQE`81
+L16 142
+VfjPST>X0j5K:=Qa<O_LU22
+!s100 CT<g`aKk0;C26dn3Un1GD1
 R2
 32
-R38
+R35
 !i10b 1
 R39
-R87
 R88
+R89
 !i113 1
 R3
 R4
 Evoltimetro
-Z89 w1796732306
-!i122 40
+Z90 w1796732306
+!i122 70
 R1
-Z90 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd
-Z91 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd
+Z91 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd
+Z92 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd
 l0
 L4 1
 VSKC=R<BDE[WEJ_]d50NzO3
 !s100 S2KkoO8fa0<YIQV47A0GC3
 R2
 32
-R38
+R72
 !i10b 1
 R39
-Z92 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd|
-Z93 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd|
+Z93 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd|
+Z94 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd|
 !i113 1
 R3
 R4
 Aestructural
 R0
-R48
+R47
 R76
 R34
 R25
 DEx4 work 10 voltimetro 0 22 SKC=R<BDE[WEJ_]d50NzO3
-!i122 40
+!i122 70
 l16
 L13 60
 VfF6DQiNzhje7`iVeQQEJo2
 !s100 D;8oFBg8<2?YDe`_EP;X91
 R2
 32
-R38
+R72
 !i10b 1
 R39
-R92
 R93
+R94
 !i113 1
 R3
 R4
 Evoltimetro_toplevel
-Z94 w1796729828
-!i122 41
+Z95 w1796729828
+!i122 71
 R1
-Z95 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd
-Z96 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd
+Z96 8C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd
+Z97 FC:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd
 l0
 L15 1
 VG`@?I;@>Q0j8BE`Gk]1;Y3
 !s100 ND];1^l;EORJfOTmFeTeW3
 R2
 32
-R73
+R72
 !i10b 1
-R74
-Z97 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd|
-Z98 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd|
+R73
+Z98 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd|
+Z99 !s107 C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd|
 !i113 1
 R3
 R4
 Avoltimetro_toplevel_arq
-R83
-!i122 41
+R84
+!i122 71
 l67
 L30 67
 VWQ>X9dOW7Po9iA]?bbdZ60
 !s100 =JK2c>e5WlSVjC5=BFW6G1
 R2
 32
-R73
+R72
 !i10b 1
-R74
-R97
+R73
 R98
+R99
 !i113 1
 R3
 R4

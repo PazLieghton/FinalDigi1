@@ -33,12 +33,6 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling architecture estructural of contador_binario10
 -- Loading entity ffd
 
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd}
-Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
--- Loading package STANDARD
--- Compiling entity Voltimetro_toplevel
--- Compiling architecture Voltimetro_toplevel_arq of Voltimetro_toplevel
-
 } {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/mux_logic.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
@@ -46,6 +40,12 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Loading package NUMERIC_BIT
 -- Compiling entity mux_logic
 -- Compiling architecture structural of mux_logic
+
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro_toplevel.vhd}
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Compiling entity Voltimetro_toplevel
+-- Compiling architecture Voltimetro_toplevel_arq of Voltimetro_toplevel
 
 } {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/reg_12bit.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
@@ -73,22 +73,6 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling entity sigma_delta
 -- Compiling architecture structural of sigma_delta
 
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_vga.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_vga.vhd}
-Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
--- Loading package STANDARD
--- Compiling entity tb_vga_sync
--- Compiling architecture sim of tb_vga_sync
--- Loading package TEXTIO
--- Loading package NUMERIC_BIT
--- Loading entity Vga_lab
-
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/tb_Voltimetro_toplevel.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:\Users\pazli\Documents\Github\FinalDigi1\Codigo Aparte + TB\Modelsim\tb_Voltimetro_toplevel.vhd}
-Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
--- Loading package STANDARD
--- Compiling entity tb_Voltimetro_toplevel
--- Compiling architecture sim of tb_Voltimetro_toplevel
--- Loading entity Voltimetro_toplevel
-
 } {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/Voltimetro.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
@@ -99,12 +83,6 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Loading package TEXTIO
 -- Loading package NUMERIC_BIT
 -- Loading entity Vga_lab
-
-} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter_3d.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter_3d.vhd}
-Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
--- Loading package STANDARD
--- Compiling entity bcd_counter_3d
--- Compiling architecture structural of bcd_counter_3d
 
 } {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/canal_medicion.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
@@ -117,5 +95,11 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Loading entity bcd_counter
 -- Loading entity bcd_counter_3d
 -- Loading entity reg_12bit
+
+} {} {}} {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter_3d.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/pazli/Documents/Github/FinalDigi1/Codigo Aparte + TB/Modelsim/bcd_counter_3d.vhd}
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Compiling entity bcd_counter_3d
+-- Compiling architecture structural of bcd_counter_3d
 
 } {} {}}
