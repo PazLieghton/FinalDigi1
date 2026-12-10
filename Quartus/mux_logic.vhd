@@ -25,14 +25,17 @@ architecture structural of mux_logic is
     --Convierte la posición dentro de una celda de 20 grupos
     --a una de las ocho columnas de la fuente.
     function columna_celda(local : natural) return natural is
+        variable n : unsigned(4 downto 0);
+        variable c : bit_vector(2 downto 0);
     begin
-        if local < 2 then
-            return 0;
-        elsif local >= 18 then --Use comparadores no compuertas logicas, muy largo--
-            return 7; --Quartus se la arregla--
-        else
-            return (local - 2) / 2;
-        end if;
+        n := to_unsigned(local, 5);
+        c(2) := n(4) or (n(3) and (n(2) or n(1)));
+        c(1) := ((not n(4)) and n(2) and n(1)) or
+                ((not n(4)) and n(3) and (not n(2)) and (not n(1))) or
+                (n(4) and (not n(3)) and (not n(2)));
+        c(0) := ((not n(4)) and (not n(1)) and (n(2) or n(3))) or
+                (n(4) and (not n(3)) and (not n(2)));
+        return to_integer(unsigned(c));
     end function;
 
     -- Crea la tabla que convierte cada grupo horizontal en una columna de la fuente.
