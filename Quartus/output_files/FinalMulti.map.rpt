@@ -1,5 +1,5 @@
 Analysis & Synthesis report for FinalMulti
-Wed Dec 09 23:56:28 2026
+Thu Dec 10 00:02:16 2026
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -10,7 +10,40 @@ Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edit
   2. Analysis & Synthesis Summary
   3. Analysis & Synthesis Settings
   4. Parallel Compilation
-  5. Analysis & Synthesis Messages
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. Registers Removed During Synthesis
+  9. General Register Statistics
+ 10. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 11. Source assignments for Top-level Entity: |acyiib
+ 12. Parameter Settings for User Entity Instance: Top-level Entity: |acyiib
+ 13. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras
+ 14. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas
+ 15. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion
+ 16. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion
+ 17. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion
+ 18. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo
+ 19. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal
+ 20. Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical
+ 21. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ffd:ret_vs"
+ 22. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ffd:ret_hs"
+ 23. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3"
+ 24. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2"
+ 25. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1"
+ 26. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical"
+ 27. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal"
+ 28. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo"
+ 29. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:H1"
+ 30. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter:bloques"
+ 31. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion"
+ 32. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas"
+ 33. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques"
+ 34. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras"
+ 35. Port Connectivity Checks: "Voltimetro_toplevel:nucleo|ffd_en:ffd_i"
+ 36. Port Connectivity Checks: "Voltimetro_toplevel:nucleo"
+ 37. Elapsed Time Per Partition
+ 38. Analysis & Synthesis Messages
 
 
 
@@ -36,20 +69,20 @@ applicable agreement for further details.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Failed - Wed Dec 09 23:56:28 2026               ;
+; Analysis & Synthesis Status        ; Successful - Thu Dec 10 00:02:16 2026           ;
 ; Quartus II 64-Bit Version          ; 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition ;
 ; Revision Name                      ; FinalMulti                                      ;
 ; Top-level Entity Name              ; acyiib                                          ;
 ; Family                             ; Cyclone II                                      ;
-; Total logic elements               ; N/A until Partition Merge                       ;
-;     Total combinational functions  ; N/A until Partition Merge                       ;
-;     Dedicated logic registers      ; N/A until Partition Merge                       ;
-; Total registers                    ; N/A until Partition Merge                       ;
-; Total pins                         ; N/A until Partition Merge                       ;
-; Total virtual pins                 ; N/A until Partition Merge                       ;
-; Total memory bits                  ; N/A until Partition Merge                       ;
-; Embedded Multiplier 9-bit elements ; N/A until Partition Merge                       ;
-; Total PLLs                         ; N/A until Partition Merge                       ;
+; Total logic elements               ; 490                                             ;
+;     Total combinational functions  ; 412                                             ;
+;     Dedicated logic registers      ; 215                                             ;
+; Total registers                    ; 215                                             ;
+; Total pins                         ; 48                                              ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 0                                               ;
+; Embedded Multiplier 9-bit elements ; 0                                               ;
+; Total PLLs                         ; 0                                               ;
 +------------------------------------+-------------------------------------------------+
 
 
@@ -149,13 +182,743 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +----------------------------+--------+
 
 
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                      ;
++----------------------------------+-----------------+-----------------+----------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type       ; File Name with Absolute Path                                               ; Library ;
++----------------------------------+-----------------+-----------------+----------------------------------------------------------------------------+---------+
+; Voltimetro_toplevel.vhd          ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/Voltimetro_toplevel.vhd ;         ;
+; Voltimetro.vhd                   ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/Voltimetro.vhd          ;         ;
+; Vga_lab.vhd                      ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/Vga_lab.vhd             ;         ;
+; sigma_delta.vhd                  ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/sigma_delta.vhd         ;         ;
+; ROM_EP2C5.vhd                    ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/ROM_EP2C5.vhd           ;         ;
+; reg_12bit.vhd                    ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/reg_12bit.vhd           ;         ;
+; mux_logic.vhd                    ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/mux_logic.vhd           ;         ;
+; ffd.vhd                          ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/ffd.vhd                 ;         ;
+; contador_binario10.vhd           ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/contador_binario10.vhd  ;         ;
+; canal_medicion.vhd               ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/canal_medicion.vhd      ;         ;
+; bin_counter.vhd                  ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/bin_counter.vhd         ;         ;
+; bcd_counter_3d.vhd               ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/bcd_counter_3d.vhd      ;         ;
+; bcd_counter.vhd                  ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/bcd_counter.vhd         ;         ;
+; acyiib_impl.vhd                  ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/acyiib_impl.vhd         ;         ;
+; acyiib.vhd                       ; yes             ; User VHDL File  ; C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/acyiib.vhd              ;         ;
++----------------------------------+-----------------+-----------------+----------------------------------------------------------------------------+---------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                                                         ;
++---------------------------------------------+-------------------------------------------------------+
+; Resource                                    ; Usage                                                 ;
++---------------------------------------------+-------------------------------------------------------+
+; Estimated Total logic elements              ; 490                                                   ;
+;                                             ;                                                       ;
+; Total combinational functions               ; 412                                                   ;
+; Logic element usage by number of LUT inputs ;                                                       ;
+;     -- 4 input functions                    ; 283                                                   ;
+;     -- 3 input functions                    ; 90                                                    ;
+;     -- <=2 input functions                  ; 39                                                    ;
+;                                             ;                                                       ;
+; Logic elements by mode                      ;                                                       ;
+;     -- normal mode                          ; 412                                                   ;
+;     -- arithmetic mode                      ; 0                                                     ;
+;                                             ;                                                       ;
+; Total registers                             ; 215                                                   ;
+;     -- Dedicated logic registers            ; 215                                                   ;
+;     -- I/O registers                        ; 0                                                     ;
+;                                             ;                                                       ;
+; I/O pins                                    ; 48                                                    ;
+; Embedded Multiplier 9-bit elements          ; 0                                                     ;
+; Maximum fan-out node                        ; Voltimetro_toplevel:nucleo|ffd_en:ffd_i|ffd:base_ff|q ;
+; Maximum fan-out                             ; 215                                                   ;
+; Total fan-out                               ; 1988                                                  ;
+; Average fan-out                             ; 2.95                                                  ;
++---------------------------------------------+-------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                              ;
++-----------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; Compilation Hierarchy Node                    ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                                   ; Library Name ;
++-----------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; |acyiib                                       ; 412 (0)           ; 215 (0)      ; 0           ; 0            ; 0       ; 0         ; 48   ; 0            ; |acyiib                                                                                                                               ; work         ;
+;    |Voltimetro_toplevel:nucleo|               ; 412 (0)           ; 215 (0)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo                                                                                                    ; work         ;
+;       |Voltimetro:voltimetro_i|               ; 411 (0)           ; 214 (0)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i                                                                            ; work         ;
+;          |Vga_lab:pantalla|                   ; 228 (8)           ; 69 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla                                                           ; work         ;
+;             |ROM:fuente|                      ; 70 (70)           ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ROM:fuente                                                ; work         ;
+;             |contador_binario10:horizontal|   ; 18 (8)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal                             ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:0:ff           ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:1:ff           ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:2:ff           ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:3:ff           ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:4:ff           ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:5:ff           ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:6:ff           ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:7:ff           ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:8:ff           ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal|ffd:\bits_ff:9:ff           ; work         ;
+;             |contador_binario10:tiempo_grupo| ; 15 (5)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo                           ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:0:ff         ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:1:ff         ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:2:ff         ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:3:ff         ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:4:ff         ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:5:ff         ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:6:ff         ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:7:ff         ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:8:ff         ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo|ffd:\bits_ff:9:ff         ; work         ;
+;             |contador_binario10:vertical|     ; 15 (5)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical                               ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:0:ff             ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:1:ff             ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:2:ff             ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:3:ff             ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:4:ff             ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:5:ff             ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:6:ff             ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:7:ff             ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:8:ff             ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical|ffd:\bits_ff:9:ff             ; work         ;
+;             |ffd:ret_hs|                      ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ffd:ret_hs                                                ; work         ;
+;             |ffd:ret_vs|                      ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ffd:ret_vs                                                ; work         ;
+;             |mux_logic:texto|                 ; 102 (102)         ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|mux_logic:texto                                           ; work         ;
+;             |reg_12bit:frame1|                ; 0 (0)             ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1                                          ; work         ;
+;                |ffd_en:\ff_gen:0:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:0:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:0:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:10:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:10:ff                     ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:10:ff|ffd:base_ff         ; work         ;
+;                |ffd_en:\ff_gen:11:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:11:ff                     ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:11:ff|ffd:base_ff         ; work         ;
+;                |ffd_en:\ff_gen:1:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:1:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:1:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:2:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:2:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:2:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:3:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:3:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:3:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:4:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:4:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:4:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:5:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:5:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:5:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:6:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:6:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:6:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:7:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:7:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:7:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:8:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:8:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:8:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:9:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:9:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1|ffd_en:\ff_gen:9:ff|ffd:base_ff          ; work         ;
+;             |reg_12bit:frame2|                ; 0 (0)             ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2                                          ; work         ;
+;                |ffd_en:\ff_gen:0:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:0:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:0:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:10:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:10:ff                     ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:10:ff|ffd:base_ff         ; work         ;
+;                |ffd_en:\ff_gen:11:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:11:ff                     ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:11:ff|ffd:base_ff         ; work         ;
+;                |ffd_en:\ff_gen:1:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:1:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:1:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:2:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:2:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:2:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:3:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:3:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:3:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:4:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:4:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:4:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:5:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:5:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:5:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:6:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:6:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:6:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:7:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:7:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:7:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:8:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:8:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:8:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:9:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:9:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2|ffd_en:\ff_gen:9:ff|ffd:base_ff          ; work         ;
+;             |reg_12bit:frame3|                ; 0 (0)             ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3                                          ; work         ;
+;                |ffd_en:\ff_gen:0:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:0:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:0:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:10:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:10:ff                     ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:10:ff|ffd:base_ff         ; work         ;
+;                |ffd_en:\ff_gen:11:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:11:ff                     ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:11:ff|ffd:base_ff         ; work         ;
+;                |ffd_en:\ff_gen:1:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:1:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:1:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:2:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:2:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:2:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:3:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:3:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:3:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:4:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:4:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:4:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:5:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:5:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:5:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:6:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:6:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:6:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:7:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:7:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:7:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:8:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:8:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:8:ff|ffd:base_ff          ; work         ;
+;                |ffd_en:\ff_gen:9:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:9:ff                      ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3|ffd_en:\ff_gen:9:ff|ffd:base_ff          ; work         ;
+;          |bin_counter:ventana|                ; 36 (3)            ; 24 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana                                                        ; work         ;
+;             |bcd_counter:bloques|             ; 6 (2)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques                                    ; work         ;
+;                |ffd:ffd0|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques|ffd:ffd0                           ; work         ;
+;                |ffd:ffd1|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques|ffd:ffd1                           ; work         ;
+;                |ffd:ffd2|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques|ffd:ffd2                           ; work         ;
+;                |ffd:ffd3|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques|ffd:ffd3                           ; work         ;
+;             |contador_binario10:decenas|      ; 14 (4)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas                             ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:0:ff           ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:1:ff           ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:2:ff           ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:3:ff           ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:4:ff           ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:5:ff           ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:6:ff           ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:7:ff           ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:8:ff           ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas|ffd:\bits_ff:9:ff           ; work         ;
+;             |contador_binario10:muestras|     ; 13 (3)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras                            ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:0:ff          ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:1:ff          ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:2:ff          ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:3:ff          ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:4:ff          ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:5:ff          ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:6:ff          ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:7:ff          ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:8:ff          ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras|ffd:\bits_ff:9:ff          ; work         ;
+;          |canal_medicion:canal1|              ; 49 (5)            ; 40 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1                                                      ; work         ;
+;             |bcd_counter:bloques|             ; 7 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter:bloques                                  ; work         ;
+;                |ffd:ffd0|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter:bloques|ffd:ffd0                         ; work         ;
+;                |ffd:ffd1|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter:bloques|ffd:ffd1                         ; work         ;
+;                |ffd:ffd2|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter:bloques|ffd:ffd2                         ; work         ;
+;                |ffd:ffd3|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter:bloques|ffd:ffd3                         ; work         ;
+;             |bcd_counter_3d:contador|         ; 23 (0)            ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador                              ; work         ;
+;                |bcd_counter:H1|               ; 7 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:H1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd3      ; work         ;
+;                |bcd_counter:T1|               ; 8 (4)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:T1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd3      ; work         ;
+;                |bcd_counter:U1|               ; 8 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:U1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 2 (2)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd3      ; work         ;
+;             |contador_binario10:fraccion|     ; 14 (4)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion                          ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:0:ff        ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:1:ff        ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:2:ff        ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:3:ff        ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:4:ff        ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:5:ff        ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:6:ff        ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:7:ff        ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:8:ff        ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion|ffd:\bits_ff:9:ff        ; work         ;
+;             |ffd:sincronizar_muestra|         ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|ffd:sincronizar_muestra                              ; work         ;
+;             |reg_12bit:resultado|             ; 0 (0)             ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado                                  ; work         ;
+;                |ffd_en:\ff_gen:0:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:0:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:0:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:10:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:10:ff             ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:10:ff|ffd:base_ff ; work         ;
+;                |ffd_en:\ff_gen:11:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:11:ff             ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:11:ff|ffd:base_ff ; work         ;
+;                |ffd_en:\ff_gen:1:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:1:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:1:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:2:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:2:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:2:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:3:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:3:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:3:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:4:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:4:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:4:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:5:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:5:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:5:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:6:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:6:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:6:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:7:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:7:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:7:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:8:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:8:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:8:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:9:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:9:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado|ffd_en:\ff_gen:9:ff|ffd:base_ff  ; work         ;
+;             |sigma_delta:entrada|             ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|sigma_delta:entrada                                  ; work         ;
+;                |ffd:ffd_inst|                 ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|sigma_delta:entrada|ffd:ffd_inst                     ; work         ;
+;          |canal_medicion:canal2|              ; 49 (5)            ; 40 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2                                                      ; work         ;
+;             |bcd_counter:bloques|             ; 7 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter:bloques                                  ; work         ;
+;                |ffd:ffd0|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter:bloques|ffd:ffd0                         ; work         ;
+;                |ffd:ffd1|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter:bloques|ffd:ffd1                         ; work         ;
+;                |ffd:ffd2|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter:bloques|ffd:ffd2                         ; work         ;
+;                |ffd:ffd3|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter:bloques|ffd:ffd3                         ; work         ;
+;             |bcd_counter_3d:contador|         ; 23 (0)            ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador                              ; work         ;
+;                |bcd_counter:H1|               ; 7 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:H1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd3      ; work         ;
+;                |bcd_counter:T1|               ; 8 (4)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:T1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd3      ; work         ;
+;                |bcd_counter:U1|               ; 8 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:U1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 2 (2)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd3      ; work         ;
+;             |contador_binario10:fraccion|     ; 14 (4)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion                          ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:0:ff        ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:1:ff        ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:2:ff        ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:3:ff        ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:4:ff        ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:5:ff        ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:6:ff        ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:7:ff        ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:8:ff        ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion|ffd:\bits_ff:9:ff        ; work         ;
+;             |ffd:sincronizar_muestra|         ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|ffd:sincronizar_muestra                              ; work         ;
+;             |reg_12bit:resultado|             ; 0 (0)             ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado                                  ; work         ;
+;                |ffd_en:\ff_gen:0:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:0:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:0:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:10:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:10:ff             ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:10:ff|ffd:base_ff ; work         ;
+;                |ffd_en:\ff_gen:11:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:11:ff             ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:11:ff|ffd:base_ff ; work         ;
+;                |ffd_en:\ff_gen:1:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:1:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:1:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:2:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:2:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:2:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:3:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:3:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:3:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:4:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:4:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:4:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:5:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:5:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:5:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:6:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:6:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:6:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:7:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:7:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:7:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:8:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:8:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:8:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:9:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:9:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|reg_12bit:resultado|ffd_en:\ff_gen:9:ff|ffd:base_ff  ; work         ;
+;             |sigma_delta:entrada|             ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|sigma_delta:entrada                                  ; work         ;
+;                |ffd:ffd_inst|                 ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|sigma_delta:entrada|ffd:ffd_inst                     ; work         ;
+;          |canal_medicion:canal3|              ; 49 (5)            ; 41 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3                                                      ; work         ;
+;             |bcd_counter:bloques|             ; 7 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter:bloques                                  ; work         ;
+;                |ffd:ffd0|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter:bloques|ffd:ffd0                         ; work         ;
+;                |ffd:ffd1|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter:bloques|ffd:ffd1                         ; work         ;
+;                |ffd:ffd2|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter:bloques|ffd:ffd2                         ; work         ;
+;                |ffd:ffd3|                     ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter:bloques|ffd:ffd3                         ; work         ;
+;             |bcd_counter_3d:contador|         ; 23 (0)            ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador                              ; work         ;
+;                |bcd_counter:H1|               ; 7 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:H1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:H1|ffd:ffd3      ; work         ;
+;                |bcd_counter:T1|               ; 8 (4)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:T1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:T1|ffd:ffd3      ; work         ;
+;                |bcd_counter:U1|               ; 8 (3)             ; 4 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:U1               ; work         ;
+;                   |ffd:ffd0|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd0      ; work         ;
+;                   |ffd:ffd1|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd1      ; work         ;
+;                   |ffd:ffd2|                  ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd2      ; work         ;
+;                   |ffd:ffd3|                  ; 2 (2)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|bcd_counter_3d:contador|bcd_counter:U1|ffd:ffd3      ; work         ;
+;             |contador_binario10:fraccion|     ; 14 (4)            ; 10 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion                          ; work         ;
+;                |ffd:\bits_ff:0:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:0:ff        ; work         ;
+;                |ffd:\bits_ff:1:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:1:ff        ; work         ;
+;                |ffd:\bits_ff:2:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:2:ff        ; work         ;
+;                |ffd:\bits_ff:3:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:3:ff        ; work         ;
+;                |ffd:\bits_ff:4:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:4:ff        ; work         ;
+;                |ffd:\bits_ff:5:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:5:ff        ; work         ;
+;                |ffd:\bits_ff:6:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:6:ff        ; work         ;
+;                |ffd:\bits_ff:7:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:7:ff        ; work         ;
+;                |ffd:\bits_ff:8:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:8:ff        ; work         ;
+;                |ffd:\bits_ff:9:ff|            ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion|ffd:\bits_ff:9:ff        ; work         ;
+;             |ffd:retardo_captura|             ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|ffd:retardo_captura                                  ; work         ;
+;             |ffd:sincronizar_muestra|         ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|ffd:sincronizar_muestra                              ; work         ;
+;             |reg_12bit:resultado|             ; 0 (0)             ; 12 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado                                  ; work         ;
+;                |ffd_en:\ff_gen:0:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:0:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:0:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:10:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:10:ff             ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:10:ff|ffd:base_ff ; work         ;
+;                |ffd_en:\ff_gen:11:ff|         ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:11:ff             ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:11:ff|ffd:base_ff ; work         ;
+;                |ffd_en:\ff_gen:1:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:1:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:1:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:2:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:2:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:2:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:3:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:3:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:3:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:4:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:4:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:4:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:5:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:5:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:5:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:6:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:6:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:6:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:7:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:7:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:7:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:8:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:8:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:8:ff|ffd:base_ff  ; work         ;
+;                |ffd_en:\ff_gen:9:ff|          ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:9:ff              ; work         ;
+;                   |ffd:base_ff|               ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|reg_12bit:resultado|ffd_en:\ff_gen:9:ff|ffd:base_ff  ; work         ;
+;             |sigma_delta:entrada|             ; 0 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|sigma_delta:entrada                                  ; work         ;
+;                |ffd:ffd_inst|                 ; 0 (0)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|sigma_delta:entrada|ffd:ffd_inst                     ; work         ;
+;       |ffd_en:ffd_i|                          ; 1 (0)             ; 1 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|ffd_en:ffd_i                                                                                       ; work         ;
+;          |ffd:base_ff|                        ; 1 (1)             ; 1 (1)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |acyiib|Voltimetro_toplevel:nucleo|ffd_en:ffd_i|ffd:base_ff                                                                           ; work         ;
++-----------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------------------------------------------------------------------------------------------------------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                                                                                                                                                          ;
++------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+; Register name                                                                                  ; Reason for Removal                                                                                         ;
++------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+; Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|ffd:retardo_captura|q ; Merged with Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|ffd:retardo_captura|q ;
+; Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|ffd:retardo_captura|q ; Merged with Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|ffd:retardo_captura|q ;
+; Total Number of Removed Registers = 2                                                          ;                                                                                                            ;
++------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 215   ;
+; Number of registers using Synchronous Clear  ; 0     ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 0     ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 72    ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                                                        ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                              ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------------------------------+
+; 12:1               ; 4 bits    ; 32 LEs        ; 24 LEs               ; 8 LEs                  ; No         ; |acyiib|Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|mux_logic:texto|char_out[3] ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------------------------------+
+
+
++--------------------------------------------------+
+; Source assignments for Top-level Entity: |acyiib ;
++------------+---------+------+--------------------+
+; Assignment ; Value   ; From ; To                 ;
++------------+---------+------+--------------------+
+; LOCATION   ; Pin_40  ; -    ; p1[1]              ;
+; LOCATION   ; Pin_41  ; -    ; p1[2]              ;
+; LOCATION   ; Pin_42  ; -    ; p1[3]              ;
+; LOCATION   ; Pin_43  ; -    ; p1[4]              ;
+; LOCATION   ; Pin_44  ; -    ; p1[5]              ;
+; LOCATION   ; Pin_45  ; -    ; p1[6]              ;
+; LOCATION   ; Pin_47  ; -    ; p1[7]              ;
+; LOCATION   ; Pin_48  ; -    ; p1[8]              ;
+; LOCATION   ; Pin_51  ; -    ; p1[9]              ;
+; LOCATION   ; Pin_52  ; -    ; p1[10]             ;
+; LOCATION   ; Pin_53  ; -    ; p1[11]             ;
+; LOCATION   ; Pin_55  ; -    ; p1[12]             ;
+; LOCATION   ; Pin_57  ; -    ; p1[13]             ;
+; LOCATION   ; Pin_58  ; -    ; p1[14]             ;
+; LOCATION   ; Pin_59  ; -    ; p1[15]             ;
+; LOCATION   ; Pin_60  ; -    ; p1[16]             ;
+; LOCATION   ; Pin_63  ; -    ; p1[17]             ;
+; LOCATION   ; Pin_64  ; -    ; p1[18]             ;
+; LOCATION   ; Pin_65  ; -    ; p1[19]             ;
+; LOCATION   ; Pin_67  ; -    ; p1[20]             ;
+; LOCATION   ; Pin_69  ; -    ; p1[21]             ;
+; LOCATION   ; Pin_70  ; -    ; p1[22]             ;
+; LOCATION   ; Pin_71  ; -    ; p1[23]             ;
+; LOCATION   ; Pin_72  ; -    ; p1[24]             ;
+; LOCATION   ; Pin_73  ; -    ; p2_io1[3]          ;
+; LOCATION   ; Pin_74  ; -    ; p2_io1[4]          ;
+; LOCATION   ; Pin_75  ; -    ; p2_io1[5]          ;
+; LOCATION   ; Pin_76  ; -    ; p2_io1[6]          ;
+; LOCATION   ; Pin_79  ; -    ; p2_io1[7]          ;
+; LOCATION   ; Pin_80  ; -    ; p2_io1[8]          ;
+; LOCATION   ; Pin_81  ; -    ; p2_io1[9]          ;
+; LOCATION   ; Pin_86  ; -    ; p2_io1[10]         ;
+; LOCATION   ; Pin_87  ; -    ; p2_io1[11]         ;
+; LOCATION   ; Pin_88  ; -    ; p2_in[12]          ;
+; LOCATION   ; Pin_89  ; -    ; p2_in[13]          ;
+; LOCATION   ; Pin_90  ; -    ; p2_in[14]          ;
+; LOCATION   ; Pin_91  ; -    ; p2_in[15]          ;
+; LOCATION   ; Pin_92  ; -    ; p2_io2[16]         ;
+; LOCATION   ; Pin_93  ; -    ; p2_io2[17]         ;
+; LOCATION   ; Pin_94  ; -    ; p2_io2[18]         ;
+; LOCATION   ; Pin_96  ; -    ; p2_io2[19]         ;
+; LOCATION   ; Pin_97  ; -    ; p2_io2[20]         ;
+; LOCATION   ; Pin_99  ; -    ; p2_io2[21]         ;
+; LOCATION   ; Pin_100 ; -    ; p2_io2[22]         ;
+; LOCATION   ; Pin_101 ; -    ; p2_io2[23]         ;
+; LOCATION   ; Pin_103 ; -    ; p2_io2[24]         ;
+; LOCATION   ; Pin_104 ; -    ; p2_io2[25]         ;
+; LOCATION   ; Pin_17  ; -    ; osc_50mhz          ;
++------------+---------+------+--------------------+
+
+
++------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Top-level Entity: |acyiib ;
++----------------+-------+-----------------------------------------------+
+; Parameter Name ; Value ; Type                                          ;
++----------------+-------+-----------------------------------------------+
+; debug          ; false ; Enumerated                                    ;
++----------------+-------+-----------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras ;
++----------------+------------+-------------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                              ;
++----------------+------------+-------------------------------------------------------------------------------------------------------------------+
+; last           ; 1111111111 ; Unsigned Binary                                                                                                   ;
++----------------+------------+-------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas ;
++----------------+------------+------------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                             ;
++----------------+------------+------------------------------------------------------------------------------------------------------------------+
+; last           ; 0101001001 ; Unsigned Binary                                                                                                  ;
++----------------+------------+------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                                ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+; last           ; 1111111111 ; Unsigned Binary                                                                                                     ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal2|contador_binario10:fraccion ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                                ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+; last           ; 1111111111 ; Unsigned Binary                                                                                                     ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal3|contador_binario10:fraccion ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                                ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+; last           ; 1111111111 ; Unsigned Binary                                                                                                     ;
++----------------+------------+---------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo ;
++----------------+------------+--------------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                               ;
++----------------+------------+--------------------------------------------------------------------------------------------------------------------+
+; last           ; 0000000100 ; Unsigned Binary                                                                                                    ;
++----------------+------------+--------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal ;
++----------------+------------+------------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                             ;
++----------------+------------+------------------------------------------------------------------------------------------------------------------+
+; last           ; 0010000011 ; Unsigned Binary                                                                                                  ;
++----------------+------------+------------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical ;
++----------------+------------+----------------------------------------------------------------------------------------------------------------+
+; Parameter Name ; Value      ; Type                                                                                                           ;
++----------------+------------+----------------------------------------------------------------------------------------------------------------+
+; last           ; 1001110011 ; Unsigned Binary                                                                                                ;
++----------------+------------+----------------------------------------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ffd:ret_vs" ;
++------+-------+----------+----------------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                          ;
++------+-------+----------+----------------------------------------------------------------------------------+
+; rst  ; Input ; Info     ; Stuck at GND                                                                     ;
++------+-------+----------+----------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ffd:ret_hs" ;
++------+-------+----------+----------------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                          ;
++------+-------+----------+----------------------------------------------------------------------------------+
+; rst  ; Input ; Info     ; Stuck at GND                                                                     ;
++------+-------+----------+----------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame3" ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                                ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+; rst  ; Input ; Info     ; Stuck at GND                                                                           ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame2" ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                                ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+; rst  ; Input ; Info     ; Stuck at GND                                                                           ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|reg_12bit:frame1" ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                                ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+; rst  ; Input ; Info     ; Stuck at GND                                                                           ;
++------+-------+----------+----------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical" ;
++-------+-------+----------+--------------------------------------------------------------------------------------------------+
+; Port  ; Type  ; Severity ; Details                                                                                          ;
++-------+-------+----------+--------------------------------------------------------------------------------------------------+
+; rst_i ; Input ; Info     ; Stuck at GND                                                                                     ;
++-------+-------+----------+--------------------------------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal" ;
++-------+-------+----------+----------------------------------------------------------------------------------------------------+
+; Port  ; Type  ; Severity ; Details                                                                                            ;
++-------+-------+----------+----------------------------------------------------------------------------------------------------+
+; rst_i ; Input ; Info     ; Stuck at GND                                                                                       ;
++-------+-------+----------+----------------------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo" ;
++-------+--------+----------+-----------------------------------------------------------------------------------------------------+
+; Port  ; Type   ; Severity ; Details                                                                                             ;
++-------+--------+----------+-----------------------------------------------------------------------------------------------------+
+; rst_i ; Input  ; Info     ; Stuck at GND                                                                                        ;
+; ena_i ; Input  ; Info     ; Stuck at VCC                                                                                        ;
+; q_o   ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.                 ;
++-------+--------+----------+-----------------------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:H1" ;
++------+--------+----------+------------------------------------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                                                          ;
++------+--------+----------+------------------------------------------------------------------------------------------------------------------+
+; co   ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.                              ;
++------+--------+----------+------------------------------------------------------------------------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter:bloques" ;
++------+--------+----------+-----------------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                                       ;
++------+--------+----------+-----------------------------------------------------------------------------------------------+
+; co   ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.           ;
++------+--------+----------+-----------------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|contador_binario10:fraccion" ;
++------+--------+----------+-------------------------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                                               ;
++------+--------+----------+-------------------------------------------------------------------------------------------------------+
+; q_o  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.                   ;
++------+--------+----------+-------------------------------------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas" ;
++------+--------+----------+----------------------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                                            ;
++------+--------+----------+----------------------------------------------------------------------------------------------------+
+; q_o  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.                ;
++------+--------+----------+----------------------------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques" ;
++-------+--------+----------+--------------------------------------------------------------------------------------------+
+; Port  ; Type   ; Severity ; Details                                                                                    ;
++-------+--------+----------+--------------------------------------------------------------------------------------------+
+; q_out ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.        ;
++-------+--------+----------+--------------------------------------------------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras" ;
++-------+--------+----------+----------------------------------------------------------------------------------------------------+
+; Port  ; Type   ; Severity ; Details                                                                                            ;
++-------+--------+----------+----------------------------------------------------------------------------------------------------+
+; ena_i ; Input  ; Info     ; Stuck at VCC                                                                                       ;
+; q_o   ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.                ;
++-------+--------+----------+----------------------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo|ffd_en:ffd_i" ;
++-------+-------+----------+------------------------------------------+
+; Port  ; Type  ; Severity ; Details                                  ;
++-------+-------+----------+------------------------------------------+
+; rst_i ; Input ; Info     ; Stuck at GND                             ;
+; ena_i ; Input ; Info     ; Stuck at VCC                             ;
++-------+-------+----------+------------------------------------------+
+
+
++--------------------------------------------------------+
+; Port Connectivity Checks: "Voltimetro_toplevel:nucleo" ;
++-------+-------+----------+-----------------------------+
+; Port  ; Type  ; Severity ; Details                     ;
++-------+-------+----------+-----------------------------+
+; rst_i ; Input ; Info     ; Stuck at GND                ;
++-------+-------+----------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:02     ;
++----------------+--------------+
+
+
 +-------------------------------+
 ; Analysis & Synthesis Messages ;
 +-------------------------------+
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit Analysis & Synthesis
     Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
-    Info: Processing started: Wed Dec 09 23:56:27 2026
+    Info: Processing started: Thu Dec 10 00:02:11 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off FinalMulti -c FinalMulti
 Warning (20028): Parallel compilation is not licensed and has been disabled
 Info (12021): Found 2 design units, including 1 entities, in source file voltimetro_toplevel.vhd
@@ -164,10 +927,9 @@ Info (12021): Found 2 design units, including 1 entities, in source file voltime
 Info (12021): Found 2 design units, including 1 entities, in source file voltimetro.vhd
     Info (12022): Found design unit 1: Voltimetro-estructural
     Info (12023): Found entity 1: Voltimetro
-Error (10500): VHDL syntax error at Vga_lab.vhd(86) near text ";";  expecting ")", or "," File: C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/Vga_lab.vhd Line: 86
-Error (10500): VHDL syntax error at Vga_lab.vhd(87) near text "and";  expecting ")", or "," File: C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/Vga_lab.vhd Line: 87
-Error (10500): VHDL syntax error at Vga_lab.vhd(87) near text "else";  expecting ";" File: C:/Users/pazli/Documents/Github/FinalDigi1/Quartus/Vga_lab.vhd Line: 87
-Info (12021): Found 0 design units, including 0 entities, in source file vga_lab.vhd
+Info (12021): Found 2 design units, including 1 entities, in source file vga_lab.vhd
+    Info (12022): Found design unit 1: Vga_lab-estructural
+    Info (12023): Found entity 1: Vga_lab
 Info (12021): Found 2 design units, including 1 entities, in source file sigma_delta.vhd
     Info (12022): Found design unit 1: sigma_delta-structural
     Info (12023): Found entity 1: sigma_delta
@@ -204,10 +966,59 @@ Info (12021): Found 1 design units, including 0 entities, in source file acyiib_
     Info (12022): Found design unit 1: acyiib-voltimetro_3canales
 Info (12021): Found 1 design units, including 1 entities, in source file acyiib.vhd
     Info (12023): Found entity 1: acyiib
-Error: Quartus II 64-Bit Analysis & Synthesis was unsuccessful. 3 errors, 1 warning
-    Error: Peak virtual memory: 4624 megabytes
-    Error: Processing ended: Wed Dec 09 23:56:29 2026
-    Error: Elapsed time: 00:00:02
-    Error: Total CPU time (on all processors): 00:00:01
+Info (12127): Elaborating entity "acyiib" for the top level hierarchy
+Info (12129): Elaborating entity "Voltimetro_toplevel" using architecture "A:voltimetro_toplevel_arq" for hierarchy "Voltimetro_toplevel:nucleo"
+Info (12128): Elaborating entity "ffd_en" for hierarchy "Voltimetro_toplevel:nucleo|ffd_en:ffd_i"
+Info (12129): Elaborating entity "ffd" using architecture "A:ffd_arq" for hierarchy "Voltimetro_toplevel:nucleo|ffd_en:ffd_i|ffd:base_ff"
+Info (12128): Elaborating entity "Voltimetro" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i"
+Info (12129): Elaborating entity "bin_counter" using architecture "A:structural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana"
+Info (12129): Elaborating entity "contador_binario10" using architecture "A:estructural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:muestras"
+Info (12129): Elaborating entity "bcd_counter" using architecture "A:structural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques"
+Info (12128): Elaborating entity "ffd" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|bcd_counter:bloques|ffd:ffd0"
+Info (12129): Elaborating entity "contador_binario10" using architecture "A:estructural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|bin_counter:ventana|contador_binario10:decenas"
+Info (12129): Elaborating entity "canal_medicion" using architecture "A:estructural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1"
+Info (12129): Elaborating entity "sigma_delta" using architecture "A:structural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|sigma_delta:entrada"
+Info (12129): Elaborating entity "bcd_counter_3d" using architecture "A:structural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador"
+Info (12128): Elaborating entity "bcd_counter" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|bcd_counter_3d:contador|bcd_counter:U1"
+Info (12129): Elaborating entity "reg_12bit" using architecture "A:structural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|canal_medicion:canal1|reg_12bit:resultado"
+Info (12129): Elaborating entity "Vga_lab" using architecture "A:estructural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla"
+Info (12129): Elaborating entity "contador_binario10" using architecture "A:estructural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:tiempo_grupo"
+Info (12129): Elaborating entity "contador_binario10" using architecture "A:estructural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:horizontal"
+Info (12129): Elaborating entity "contador_binario10" using architecture "A:estructural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|contador_binario10:vertical"
+Info (12129): Elaborating entity "mux_logic" using architecture "A:structural" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|mux_logic:texto"
+Info (12129): Elaborating entity "ROM" using architecture "A:rom_arq" for hierarchy "Voltimetro_toplevel:nucleo|Voltimetro:voltimetro_i|Vga_lab:pantalla|ROM:fuente"
+Warning (13034): The following nodes have both tri-state and non-tri-state drivers
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io1[11]" and its non-tri-state driver.
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io1[10]" and its non-tri-state driver.
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io1[7]" and its non-tri-state driver.
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io1[5]" and its non-tri-state driver.
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io1[4]" and its non-tri-state driver.
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io2[21]" and its non-tri-state driver.
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io2[19]" and its non-tri-state driver.
+    Warning (13035): Inserted always-enabled tri-state buffer between "p2_io2[16]" and its non-tri-state driver.
+Warning (13009): TRI or OPNDRN buffers permanently enabled
+    Warning (13010): Node "p2_io1[11]~synth"
+    Warning (13010): Node "p2_io1[10]~synth"
+    Warning (13010): Node "p2_io1[7]~synth"
+    Warning (13010): Node "p2_io1[5]~synth"
+    Warning (13010): Node "p2_io1[4]~synth"
+    Warning (13010): Node "p2_io2[21]~synth"
+    Warning (13010): Node "p2_io2[19]~synth"
+    Warning (13010): Node "p2_io2[16]~synth"
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 2 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "p2_in[15]"
+    Warning (15610): No output dependent on input pin "p2_in[14]"
+Info (21057): Implemented 539 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 5 input pins
+    Info (21059): Implemented 0 output pins
+    Info (21060): Implemented 43 bidirectional pins
+    Info (21061): Implemented 491 logic cells
+Info: Quartus II 64-Bit Analysis & Synthesis was successful. 0 errors, 22 warnings
+    Info: Peak virtual memory: 4637 megabytes
+    Info: Processing ended: Thu Dec 10 00:02:16 2026
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:05
 
 
