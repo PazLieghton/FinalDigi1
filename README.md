@@ -36,3 +36,4 @@ Altera Cyclone II EP2C5T144C8.
 
 | VGA: R / G / B | 96 / 92 / 86 |
 
+Fix 12/9/2026 -> Algunas lineas del mux y vga, tenian descripciones booleanas y NO en terminos logicos.
