@@ -60,7 +60,7 @@ begin
             co    => open
         );
     -- Redondea a centesimas y habilita el incremento al completar
-    suma_centesima <= fin_bloque_alto and not bloques_altos(3) and bloques_altos(2) and not bloques_altos(1) and not bloques_altos(0);
+    suma_centesima <= fin_bloque_alto when bloques_altos = "0100" else '0';
     borrar_bcd <= rst_i or publicar;
 
     --Acumulo la lectura en tres dígitos BCD--

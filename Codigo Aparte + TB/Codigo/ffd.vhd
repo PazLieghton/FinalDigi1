@@ -42,7 +42,7 @@ end entity ffd_en;
 architecture adaptador of ffd_en is
     signal q_int, d_int : bit;
 begin
-    d_int <= (ena_i and d_i) or (not ena_i and q_int);
+    d_int <= d_i when ena_i = '1' else q_int;
 
     base_ff : entity work.ffd(ffd_arq) --Referencio al FFD_arq "normal" -- 
         port map (
